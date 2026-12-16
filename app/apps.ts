@@ -54,5 +54,11 @@ export const screens: VeraApp[][] = [
       url: "https://www.quince.com/",
       color: "#c0568a",
     },
+    {
+      name: "Marks",
+      emoji: "🛍️",
+      url: "https://www.marks.com/en.html",
+      color: "#d6322e",
+    },
   ],
 ];
