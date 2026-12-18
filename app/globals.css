@@ -251,7 +251,7 @@ body {
 }
 
 html[data-photo="1"] .wallpaper-layer {
-  filter: blur(22px) saturate(1.15);
+  filter: blur(11px) saturate(1.15);
 }
 
 .wallpaper-shade {
