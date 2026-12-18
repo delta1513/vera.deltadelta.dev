@@ -20,6 +20,25 @@ body {
   overflow: hidden;
 }
 
+/* Wallpaper samples. Image sits behind everything and never takes touches. */
+body[data-wallpaper]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: center / cover no-repeat;
+  pointer-events: none;
+}
+
+body[data-wallpaper^="flowers"]::before {
+  background-image: url(/wallpapers/flowers.webp);
+}
+
+body[data-wallpaper$="-blur"]::before {
+  inset: -3rem;
+  filter: blur(14px) saturate(1.1);
+}
+
 .home {
   position: relative;
   height: 100dvh;

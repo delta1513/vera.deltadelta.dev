@@ -23,6 +23,15 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
     setCurrent(Math.round(el.scrollLeft / el.clientWidth));
   };
 
+  // Sample preview: ?bg=flowers (sharp) or ?bg=flowers-blur (soft).
+  useEffect(() => {
+    const bg = new URLSearchParams(window.location.search).get("bg");
+    if (bg) document.body.dataset.wallpaper = bg;
+    return () => {
+      delete document.body.dataset.wallpaper;
+    };
+  }, []);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "ArrowLeft") goTo(current - 1);
