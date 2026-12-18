@@ -542,3 +542,8 @@ html[data-tone="light"] .paddle {
     animation: none !important;
   }
 }
+
+/* Settings always takes the last column, like the bottom-right slot on a tablet. */
+.settings-slot {
+  grid-column-end: -1;
+}

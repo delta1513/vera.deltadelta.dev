@@ -75,7 +75,7 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
                 </li>
               ))}
               {i === 0 && (
-                <li>
+                <li className="settings-slot">
                   <Settings tilt={TILTS[apps.length % TILTS.length]} />
                 </li>
               )}
