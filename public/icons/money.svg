@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="money">
+  <defs>
+    <filter id="mo-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="21"/>
+      <feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#mo-scrawl)" stroke="#43434b" stroke-linecap="round" stroke-linejoin="round">
+    <g transform="rotate(-8 42 40)">
+      <path fill="#f6efd2" stroke-width="4.5" d="M8 20L74 15L77 56L11 62Z"/>
+      <path fill="none" stroke-width="2" d="M15 26L68 22L70 50L17 55Z" opacity="0.7"/>
+      <path fill="#7bc96f" stroke-width="3.5" d="M32 30C40 25 52 26 54 36C55 45 44 50 36 47C29 44 28 35 32 30Z"/>
+      <path fill="none" stroke-width="2.5" d="M38 37C39 32 46 32 48 37C49 41 42 43 40 40"/>
+      <path fill="none" stroke-width="2.5" d="M21 31L22 33M62 42L63 44"/>
+    </g>
+    <path fill="#f7c948" stroke-width="4.5" d="M14 74C14 64 34 62 46 66C56 70 54 82 42 86C28 90 12 84 14 74Z"/>
+    <path fill="#e0a928" stroke-width="4.5" d="M14 74C13 82 28 90 42 86C54 82 56 74 54 72C52 80 30 86 16 78Z"/>
+    <path fill="none" stroke-width="2.5" d="M24 72C30 68 40 68 44 72" opacity="0.6"/>
+    <path fill="#f7c948" stroke-width="4.5" d="M58 56C58 46 78 44 90 48C98 52 96 64 86 68C72 72 56 66 58 56Z"/>
+    <path fill="#e0a928" stroke-width="4.5" d="M58 56C57 64 70 72 86 68C96 64 98 58 96 56C94 62 74 68 60 60Z"/>
+    <path fill="none" stroke-width="2.5" d="M68 54C74 50 84 51 88 55" opacity="0.6"/>
+    <path fill="#f7c948" stroke-width="4.5" d="M52 90C52 82 70 80 80 83C88 86 86 94 78 96C66 99 50 96 52 90Z"/>
+    <path fill="none" stroke-width="2.5" d="M62 87C68 85 76 86 78 88" opacity="0.6"/>
+  </g>
+</svg>

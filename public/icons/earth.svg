@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="earth">
+  <defs>
+    <filter id="ea-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="21"/>
+      <feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <clipPath id="ea-clip"><path d="M50 10C70 9 88 28 90 50C91 72 72 91 50 90C28 91 10 72 10 50C10 28 29 11 50 10Z"/></clipPath>
+  </defs>
+  <g filter="url(#ea-scrawl)">
+    <path fill="#1f6fe0" d="M50 10C70 9 88 28 90 50C91 72 72 91 50 90C28 91 10 72 10 50C10 28 29 11 50 10Z"/>
+    <g clip-path="url(#ea-clip)" fill="#4fb84a" stroke="#3f3f47" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M22 22L38 17L47 24L43 33L50 38L44 46L34 44L28 36L20 33Z"/>
+      <path d="M44 50L56 48L62 56L58 68L52 80L46 84L43 72L46 62L40 56Z"/>
+      <path d="M72 24L82 28L84 38L76 40L70 33Z"/>
+    </g>
+    <g stroke="#2a8f2f" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M30 24L40 22M32 30L42 28M48 58L55 56M48 66L54 64"/>
+    </g>
+    <g stroke="#a9d3ff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.8">
+      <path d="M66 60L78 56M68 68L80 63M64 76L72 73"/>
+    </g>
+    <path fill="none" stroke="#3f3f47" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" d="M50 10C70 9 88 28 90 50C91 72 72 91 50 90C28 91 10 72 10 50C10 28 29 11 50 10Z"/>
+    <path fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" d="M20 40C21 33 25 28 31 26M23 48L22 45"/>
+  </g>
+</svg>

@@ -62,7 +62,12 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
                   <a className="app" href={app.url} style={{ "--tilt": `${TILTS[(i * 3 + j) % TILTS.length]}deg` } as React.CSSProperties}>
                     <span className="icon">
                       <span className="icon-bg" style={{ background: app.color }} />
-                      <span className="icon-emoji">{app.emoji}</span>
+                      {app.icon ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img className="icon-art" src={app.icon} alt="" draggable={false} />
+                      ) : (
+                        <span className="icon-emoji">{app.emoji}</span>
+                      )}
                     </span>
                     <span className="label">{app.name}</span>
                   </a>

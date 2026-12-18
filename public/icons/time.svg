@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="clock">
+  <defs>
+    <filter id="ti-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="21"/>
+      <feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#ti-scrawl)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- bells -->
+    <path d="M17 30C9 22 13 11 24 12C30 13 33 19 31 25Z" fill="#f7c948" stroke="#4a4a52" stroke-width="4.5"/>
+    <path d="M83 30C91 22 87 11 76 12C70 13 67 19 69 25Z" fill="#f7c948" stroke="#4a4a52" stroke-width="4.5"/>
+    <!-- feet -->
+    <path d="M30 84L21 94M70 84L79 94" stroke="#4a4a52" stroke-width="5" fill="none"/>
+    <!-- body -->
+    <path d="M50 10C74 9 90 27 90 51C91 75 73 91 50 90C26 91 9 74 10 50C10 27 27 11 50 10Z" fill="#f7c948" stroke="#4a4a52" stroke-width="5"/>
+    <!-- face -->
+    <path d="M50 20C67 19 80 33 80 50C80 67 67 80 50 80C33 81 20 67 20 50C20 33 33 20 50 20Z" fill="#fff6dc" stroke="#4a4a52" stroke-width="3"/>
+    <!-- marks -->
+    <g fill="#4a4a52"><circle cx="50" cy="27" r="3"/><circle cx="73" cy="50" r="3"/><circle cx="50" cy="73" r="3"/><circle cx="27" cy="50" r="3"/></g>
+    <path d="M61 30L63 33M70 39L73 41M70 61L73 59M61 70L63 67M39 70L37 67M30 61L27 59M30 39L27 41M39 30L37 33" stroke="#4a4a52" stroke-width="2.2" fill="none"/>
+    <!-- hands -->
+    <path d="M50 50L50 33" stroke="#4a4a52" stroke-width="5" fill="none"/>
+    <path d="M50 50L63 58" stroke="#d94f3d" stroke-width="4.5" fill="none"/>
+    <circle cx="50" cy="50" r="4" fill="#4a4a52"/>
+    <path d="M24 66C18 50 20 38 28 28" stroke="#fff3b0" stroke-width="2.5" fill="none" opacity="0.8"/>
+  </g>
+</svg>

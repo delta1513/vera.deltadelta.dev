@@ -57,7 +57,7 @@ Before you finish, ask this question: "Can Vera use this feature with one hand, 
 ## How this site works
 
 - The list of apps is in `app/apps.ts`. It is a list of screens. Each screen is a list of apps.
-- To add an app, add one entry (`name`, `emoji`, `url`, and optionally `color`) to the screen that you want. To make a new screen, add a new list.
+- To add an app, add one entry (`name`, `icon`, `emoji`, `url`, and `color`) to the screen that you want. Every app needs its own hand-drawn SVG icon. A sub-agent draws it. Read `.claude/skills/add-app-icon/SKILL.md` first. To make a new screen, add a new list.
 - Keep `name` to one simple word.
 - The user can move between screens with the arrow buttons or by swiping. Both must keep working.
 - An app opens in the same tab. The browser back button returns to this site.
