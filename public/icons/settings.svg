@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="settings">
+  <defs>
+    <filter id="set-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="34"/>
+      <feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#set-scrawl)" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="#f7b92a" stroke="#43434b" stroke-width="5" d="M43 9L58 8L60 21L69 25L79 17L90 27L82 37L86 46L97 48L96 63L85 65L81 74L89 83L79 92L69 85L61 89L58 100L43 99L41 88L32 84L22 92L11 82L19 72L15 63L4 61L5 46L16 44L20 35L12 26L22 16L32 23L40 20Z" transform="translate(0 -4) scale(1 .96) translate(0 3)"/>
+    <path fill="none" stroke="#fff0a8" stroke-width="3.5" opacity="0.85" d="M22 34L34 24M18 52L20 44"/>
+    <path fill="none" stroke="#c9780c" stroke-width="2.5" opacity="0.7" d="M70 72L78 62M62 80L70 76"/>
+    <path fill="#8b92a0" stroke="#43434b" stroke-width="5" d="M50 33C61 32 68 40 67 50C66 61 58 67 49 66C39 65 33 58 34 49C35 39 41 34 50 33Z"/>
+    <path fill="none" stroke="#d4d8e0" stroke-width="2.5" opacity="0.8" d="M41 42L46 38"/>
+  </g>
+</svg>

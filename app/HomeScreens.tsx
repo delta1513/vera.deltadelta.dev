@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { VeraApp } from "./apps";
+import Settings from "./Settings";
 
 /** Small hand-placed tilts so each icon looks drawn by hand, not stamped. */
 const TILTS = [-2.5, 1.8, -1, 2.6, -1.8, 1, -2.2];
@@ -95,6 +96,8 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
           <span key={i} className={i === current ? "dot dot-active" : "dot"} />
         ))}
       </div>
+
+      <Settings />
     </div>
   );
 }
