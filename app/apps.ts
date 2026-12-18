@@ -51,14 +51,14 @@ export const screens: VeraApp[][] = [
   ],
   [
     {
-      name: "LLB",
+      name: "LLBean",
       icon: "/icons/llb.svg",
       emoji: "🛍️",
       url: "https://www.llbean.ca/",
       color: "#2f6b4f",
     },
     {
-      name: "Q",
+      name: "Quince",
       icon: "/icons/q.svg",
       emoji: "🛍️",
       url: "https://www.quince.com/",
