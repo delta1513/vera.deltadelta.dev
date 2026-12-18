@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" width="120" height="160" role="img" aria-label="left">
+  <defs>
+    <filter id="la-canvas" x="-2%" y="-2%" width="104%" height="104%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.7 0.08" numOctaves="2" seed="5" result="w"/>
+      <feColorMatrix in="w" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.35  0 0 0 0.35 -0.08" result="t"/>
+      <feComposite in="t" in2="SourceGraphic" operator="in" result="g"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge>
+    </filter>
+    <filter id="la-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#5a4320" flood-opacity="0.3"/>
+    </filter>
+    <filter id="la-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="13"/>
+      <feDisplacementMap in="SourceGraphic" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g transform="rotate(-3 60 80)">
+    <path filter="url(#la-shadow)" fill="#e9dcc0" d="M9 12L22 8L38 11L55 7L73 10L92 6L110 11L113 28L110 47L114 66L111 86L113 107L109 126L112 146L94 150L76 147L58 151L40 148L22 152L8 147L11 128L7 108L11 88L8 68L12 48L8 30Z"/>
+    <path filter="url(#la-canvas)" fill="#e9dcc0" d="M9 12L22 8L38 11L55 7L73 10L92 6L110 11L113 28L110 47L114 66L111 86L113 107L109 126L112 146L94 150L76 147L58 151L40 148L22 152L8 147L11 128L7 108L11 88L8 68L12 48L8 30Z"/>
+    <g filter="url(#la-scrawl)" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 128L40 122M24 138L52 131M60 134L96 128" stroke="#4a4a52" stroke-width="1.6" fill="none" opacity="0.45"/>
+      <path d="M16 24L38 19M70 22L98 18" stroke="#4a4a52" stroke-width="1.5" fill="none" opacity="0.4"/>
+      <path fill="#f7c948" stroke="#4a4a52" stroke-width="6.5" d="M92 56L58 57L57 38L16 82L56 124L58 105L93 107L90 93L96 80Z"/>
+      <path fill="none" stroke="#fff3b0" stroke-width="3" opacity="0.8" d="M26 82L52 54M62 66L86 65"/>
+      <path fill="none" stroke="#c98a10" stroke-width="2" opacity="0.7" d="M38 90L52 106M64 98L84 99M66 74L80 71"/>
+    </g>
+  </g>
+</svg>

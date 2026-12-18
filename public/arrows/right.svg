@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 160" width="120" height="160" role="img" aria-label="Right">
+<defs>
+<filter id="ra-canvas" x="-2%" y="-2%" width="104%" height="104%">
+<feTurbulence type="fractalNoise" baseFrequency="0.7 0.09" numOctaves="2" seed="11" result="w"/>
+<feColorMatrix in="w" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.47  0 0 0 0 0.35  0 0 0 0.4 -0.1" result="t"/>
+<feComposite in="t" in2="SourceGraphic" operator="in" result="g"/>
+<feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge>
+</filter>
+<filter id="ra-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+<feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="4"/>
+<feDisplacementMap in="SourceGraphic" scale="4" xChannelSelector="R" yChannelSelector="G"/>
+</filter>
+</defs>
+<g transform="rotate(3 60 80)">
+<path filter="url(#ra-canvas)" fill="#e9dcc0" d="M9 12L30 7L52 11L77 5L102 10L113 9L111 34L114 62L110 88L113 118L109 146L84 152L58 148L33 154L10 149L6 122L9 94L5 66L8 38Z"/>
+<g filter="url(#ra-scrawl)" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#f6bd2f" stroke="#4a4a52" stroke-width="6.5" d="M18 62L64 59L60 33L72 29L104 77L74 128L62 122L65 98L20 101L16 82Z"/>
+<path fill="none" stroke="#4a4a52" stroke-width="2.2" opacity=".75" d="M25 70L52 68M24 80L56 78M26 91L50 89M68 45L90 74M72 40L96 72"/>
+<path fill="none" stroke="#fff3c0" stroke-width="3" opacity=".7" d="M30 66L58 64M70 120L92 84"/>
+</g>
+</g>
+</svg>

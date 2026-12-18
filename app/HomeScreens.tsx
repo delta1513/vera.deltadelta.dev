@@ -3,6 +3,9 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import type { VeraApp } from "./apps";
 
+/** Small hand-placed tilts so each icon looks drawn by hand, not stamped. */
+const TILTS = [-2.5, 1.8, -1, 2.6, -1.8, 1, -2.2];
+
 export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
   const track = useRef<HTMLDivElement>(null);
   const [current, setCurrent] = useState(0);
@@ -31,25 +34,35 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
 
   return (
     <div className="home">
-      <button
-        type="button"
-        className="paddle paddle-left"
-        aria-label="Previous screen"
-        disabled={current === 0}
-        onClick={() => goTo(current - 1)}
-      >
-        ◀
-      </button>
+      <svg className="defs" aria-hidden="true" width="0" height="0">
+        <filter id="scrawl" x="-10%" y="-10%" width="120%" height="120%">
+          <feTurbulence type="turbulence" baseFrequency="0.04" numOctaves="2" seed="9" />
+          <feDisplacementMap in="SourceGraphic" scale="7" xChannelSelector="R" yChannelSelector="G" />
+        </filter>
+      </svg>
+
+      {current > 0 && (
+        <button
+          type="button"
+          className="paddle paddle-left"
+          aria-label="Previous screen"
+          onClick={() => goTo(current - 1)}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/arrows/left.svg" alt="" draggable={false} />
+        </button>
+      )}
 
       <div className="track" ref={track} onScroll={onScroll}>
         {screens.map((apps, i) => (
           <section className="screen" key={i}>
             <ul className="grid">
-              {apps.map((app) => (
+              {apps.map((app, j) => (
                 <li key={app.url}>
-                  <a className="app" href={app.url}>
-                    <span className="icon" style={{ background: app.color }}>
-                      {app.emoji}
+                  <a className="app" href={app.url} style={{ "--tilt": `${TILTS[(i * 3 + j) % TILTS.length]}deg` } as React.CSSProperties}>
+                    <span className="icon">
+                      <span className="icon-bg" style={{ background: app.color }} />
+                      <span className="icon-emoji">{app.emoji}</span>
                     </span>
                     <span className="label">{app.name}</span>
                   </a>
@@ -60,15 +73,17 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
         ))}
       </div>
 
-      <button
-        type="button"
-        className="paddle paddle-right"
-        aria-label="Next screen"
-        disabled={current === screens.length - 1}
-        onClick={() => goTo(current + 1)}
-      >
-        ▶
-      </button>
+      {current < screens.length - 1 && (
+        <button
+          type="button"
+          className="paddle paddle-right"
+          aria-label="Next screen"
+          onClick={() => goTo(current + 1)}
+        >
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/arrows/right.svg" alt="" draggable={false} />
+        </button>
+      )}
 
       <div className="dots" aria-hidden="true">
         {screens.map((_, i) => (
