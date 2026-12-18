@@ -74,6 +74,11 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
                   </a>
                 </li>
               ))}
+              {i === 0 && (
+                <li>
+                  <Settings tilt={TILTS[apps.length % TILTS.length]} />
+                </li>
+              )}
             </ul>
           </section>
         ))}
@@ -97,7 +102,6 @@ export default function HomeScreens({ screens }: { screens: VeraApp[][] }) {
         ))}
       </div>
 
-      <Settings />
     </div>
   );
 }

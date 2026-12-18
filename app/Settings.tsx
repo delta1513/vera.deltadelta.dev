@@ -13,7 +13,7 @@ const OPTIONS: { view: View; name: string; icon: string; color: string }[] = [
   { view: "wallpaper", name: "Wallpaper", icon: "/icons/wallpaper.svg", color: "#8b5cf6" },
 ];
 
-export default function Settings() {
+export default function Settings({ tilt: tileTilt }: { tilt: number }) {
   const [open, setOpen] = useState(false);
   const [closing, setClosing] = useState(false);
   const [view, setView] = useState<View>("menu");
@@ -74,7 +74,7 @@ export default function Settings() {
         className="app settings-tile"
         aria-label="Settings"
         aria-haspopup="dialog"
-        style={tilt(3)}
+        style={{ "--tilt": `${tileTilt}deg` } as React.CSSProperties}
         onClick={() => setOpen(true)}
       >
         <span className="icon">
