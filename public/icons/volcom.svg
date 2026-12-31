@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><filter id="vcap-scrawl" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<g filter="url(#vcap-scrawl)" stroke="#3f3f47" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<!-- crown -->
+<path d="M9 68 C7 42 21 23 43 22 C62 22 74 39 75 62 C55 66 33 70 9 68 Z" fill="#2f6fd0"/>
+<!-- white front panel -->
+<path d="M44 23 C62 23 74 39 75 62 C66 63.500 56 65 47 66 C51 51 51 35 44 23 Z" fill="#fffdf6"/>
+<!-- curved brim -->
+<path d="M47 65 C60 57 80 57 90 63 C97 68 97 80 91 80 C86 80 83 74 72 72 C63 70 54 70 47 65 Z" fill="#2f6fd0"/>
+<!-- button -->
+<path d="M36 23 C35 13 51 13 50 23 Z" fill="#fffdf6"/>
+<!-- seam, eyelet, back strap opening -->
+<path d="M43 24 C31 34 27 50 28 67" fill="none" stroke-width="2.600"/>
+<path d="M11 67 C12 55 24 55 25 68 Z" fill="#e07b24" stroke-width="3.500"/>
+<path d="M19 45 C21 38 26 33 31 31" fill="none" stroke="#a9ccf5" stroke-width="4"/>
+<circle cx="39" cy="39" r="1.500" fill="#3f3f47" stroke-width="2"/>
+</g>
+</svg>

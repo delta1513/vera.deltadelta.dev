@@ -71,5 +71,19 @@ export const screens: VeraApp[][] = [
       url: "https://www.marks.com/en.html",
       color: "#d6322e",
     },
+    {
+      name: "Kuhl",
+      icon: "/icons/kuhl.svg",
+      emoji: "🛍️",
+      url: "https://ca.kuhl.com/",
+      color: "#7a5cc0",
+    },
+    {
+      name: "Volcom",
+      icon: "/icons/volcom.svg",
+      emoji: "🛍️",
+      url: "https://www.volcom.com/",
+      color: "#e07b24",
+    },
   ],
 ];

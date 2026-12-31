@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><filter id="kuhl-scrawl" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="11" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.8" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<g filter="url(#kuhl-scrawl)" stroke="#43434b" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#d2ac62" d="M27 17 Q50 14 73 17 Q77 30 79 46 Q82 70 84 92 Q71 95 59 93 Q55 70 50 46 Q46 70 41 93 Q28 95 16 92 Q18 68 21 46 Q23 30 27 17Z"/>
+<path fill="#d2ac62" d="M27 8 Q50 5 73 8 L74 19 Q50 17 26 19Z"/>
+<path fill="#7b4a2a" d="M26 11 Q50 9 74 11 L74 18 Q50 16 26 18Z" stroke-width="3"/>
+<path fill="#ffd34d" d="M42 7.5 Q50 6.5 58 7.5 L58 21 Q50 22 42 21Z" stroke-width="2.4"/>
+<path fill="#7b4a2a" d="M47 12 L53 12 L53 16.5 L47 16.5Z" stroke-width="1.6"/>
+<path fill="none" d="M50 21 Q51 32 50 44 M29 20 Q31 30 40 29 M71 20 Q69 30 60 29" stroke-width="2.8"/>
+<path fill="#b78d45" d="M19 52 Q29 50 38 53 Q37 63 36 72 Q27 74 18 71Z" stroke-width="3.4"/>
+<path fill="#b78d45" d="M62 53 Q71 50 81 52 Q82 62 82 71 Q73 74 64 72Z" stroke-width="3.4"/>
+<path fill="#e3c27c" d="M18 50 Q29 48 39 51 L38 59 Q29 57 18 58Z" stroke-width="3.2"/>
+<path fill="#e3c27c" d="M61 51 Q71 48 82 50 L82 58 Q72 57 62 59Z" stroke-width="3.2"/>
+<path fill="none" d="M17 84 Q28 87 42 85 M58 85 Q70 87 83 84" stroke-width="2.6"/>
+<path fill="none" stroke="#f3dca8" d="M30 36 Q28 40 27 45 M25 77 L24 81" stroke-width="3"/>
+</g>
+<circle cx="28.5" cy="55" r="1.9" fill="#43434b"/><circle cx="72" cy="55" r="1.9" fill="#43434b"/>
+</svg>
