@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<defs><filter id="barc-scrawl" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<g filter="url(#barc-scrawl)" stroke="#3f3f47" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#c8453a" d="M17 44 L50 17 L84 45 L83 92 Q50 94 17 92Z"/>
+<path fill="none" stroke="#9c322c" stroke-width="2.4" d="M20 57 L28 57 M73 57 L81 58 M19 70 L25 70 M76 71 L80 71 M20 82 L25 82 M75 83 L81 82"/>
+<path fill="#3d6fa8" d="M50 5 Q70 22 96 43 L88 54 Q68 38 50 23 Q32 38 12 54 L4 43 Q30 22 50 5Z"/>
+<path fill="#4a3832" d="M28 92 L28 64 Q29 39 50 39 Q72 39 72 64 L72 92Z"/>
+<path fill="#fff4dc" d="M35 66 Q35 49 50 49 Q66 49 65 66 Q66 78 62 85 Q50 95 38 85 Q34 78 35 66Z"/>
+<path fill="#a9652f" d="M38 51 Q27 51 27 66 Q27 79 35 77 Q41 70 42 55Z"/>
+<path fill="#a9652f" d="M62 51 Q73 51 73 66 Q73 79 65 77 Q59 70 58 55Z"/>
+<path fill="#fff4dc" stroke-width="3.6" d="M35 90 Q34 83 41 83 Q47 83 46 91Z M54 91 Q53 83 59 83 Q66 83 65 90Z"/>
+</g>
+<g stroke="#3f3f47" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="43.5" cy="63" r="3" fill="#33282a"/><circle cx="56.5" cy="63" r="3" fill="#33282a"/>
+<path d="M45 70.5 Q50 68.5 55 70.5 Q53 75 50 75.5 Q47 75 45 70.5Z" fill="#33282a" stroke-width="1.5"/>
+<path d="M46 80 Q46 87 50 87 Q54 87 54 80Z" fill="#f07c86" stroke-width="2"/>
+<path d="M43 78 Q47 81 50 77 Q53 81 57 78 M50 76 L50 77" fill="none" stroke-width="2.4"/>
+</g>
+</svg>

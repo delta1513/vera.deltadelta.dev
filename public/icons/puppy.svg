@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="puppy">
+  <defs>
+    <filter id="pu-scrawl" x="-8%" y="-8%" width="116%" height="116%">
+      <feTurbulence type="turbulence" baseFrequency="0.05" numOctaves="2" seed="11"/>
+      <feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g filter="url(#pu-scrawl)" stroke="#3f3f47" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- tail -->
+    <path fill="#f3b45a" d="M54 79C68 84 78 78 78 66C78 60 70 60 69 66C69 72 63 73 56 70Z"/>
+    <!-- body -->
+    <path fill="#f3b45a" d="M22 54C14 66 12 80 17 89C24 94 52 94 59 89C64 78 60 64 50 54Z"/>
+    <!-- chest -->
+    <path fill="#fff4df" stroke="none" d="M28 60Q36 66 45 60Q48 74 37 80Q26 75 28 60Z"/>
+    <!-- front legs and paws -->
+    <path fill="#fff4df" d="M25 70L24 86Q17 88 19 93Q27 96 33 92L34 72M40 72L41 92Q48 96 55 93Q57 88 50 86L49 70"/>
+    <!-- head -->
+    <path fill="#f3b45a" d="M36 13C53 12 62 24 61 39C60 54 49 60 36 60C22 60 12 52 12 39C11 24 20 13 36 13Z"/>
+    <!-- muzzle -->
+    <path fill="#fff4df" stroke="none" d="M36 38C47 38 52 46 49 52C45 58 27 58 23 52C20 46 25 38 36 38Z"/>
+    <!-- ears -->
+    <path fill="#9a5a32" d="M20 18C8 17 3 32 6 45C8 52 17 50 19 42C20 34 23 28 27 21C27 17 24 18 20 18Z"/>
+    <path fill="#9a5a32" d="M52 18C64 17 69 32 66 45C64 52 55 50 53 42C52 34 49 28 45 21C45 17 48 18 52 18Z"/>
+    <!-- happy eyes -->
+    <path fill="none" stroke-width="3.5" d="M24 35Q28 29 32 35M40 35Q44 29 48 35"/>
+    <!-- tongue, mouth, nose -->
+    <path fill="#ff7d8c" stroke-width="3" d="M31 50Q30 60 36 60Q42 60 41 50Z"/>
+    <path fill="none" stroke-width="2.8" d="M36 46V50M27 48Q31 53 36 50Q41 53 45 48"/>
+    <path fill="#3f3f47" stroke-width="2" d="M31 41Q36 39 41 41Q40 46 36 47Q32 46 31 41Z"/>
+    <!-- heart -->
+    <path fill="#ee2f3c" d="M81 45C72 39 63 31 66 22C69 14 78 15 81 22C84 14 94 14 96 22C98 32 90 39 81 45Z"/>
+    <path fill="none" stroke="#fff" stroke-width="3" d="M71 24Q72 20 75 20"/>
+  </g>
+</svg>

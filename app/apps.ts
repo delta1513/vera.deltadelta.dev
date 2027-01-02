@@ -85,5 +85,19 @@ export const screens: VeraApp[][] = [
       url: "https://www.volcom.com/",
       color: "#e07b24",
     },
+    {
+      name: "Puppy",
+      icon: "/icons/puppy.svg",
+      emoji: "🐶",
+      url: "https://www.localpetfinder.org/new-south-wales/dog-adoption-sydney#browse-dogs",
+      color: "#3f9bf0",
+    },
+    {
+      name: "Barc",
+      icon: "/icons/barc.svg",
+      emoji: "🐶",
+      url: "https://www.thebarc.com.au/Adopt/Meet-our-animals-for-adoption",
+      color: "#f5b82e",
+    },
   ],
 ];
